@@ -1,2 +1,2 @@
 def countdown(remaining):
-    return max(0, remaining - 1)
+    return remaining - 1
